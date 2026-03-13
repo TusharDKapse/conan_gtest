@@ -46,3 +46,4 @@ class GTestConan(ConanFile):
 
         self.cpp_info.components["gtest"].set_property("cmake_target_name", "GTest::gtest")
         self.cpp_info.components["gtest_main"].set_property("cmake_target_name", "GTest::gtest_main")
+        self.cpp_info.components["gtest_main"].requires = ["gtest"]
